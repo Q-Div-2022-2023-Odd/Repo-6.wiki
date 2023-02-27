@@ -1,4 +1,8 @@
-|Sl No|Consumables|Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight(kg)|Qty|Total vol(m^3)|Total Weight(kg)|MJ/m^3|MJ/kg|Total EE MJ|
+|Sl No|Consumables|Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight(kg)|Qty|Total vol(m^3)|Total Weight(kg)|MJ/m^3|MJ/kg|Total EE (MJ)|
 |-----|-----------|---------|--------|------------|-----------|----------|---|--------------|----------------|------|-----|-----------|
 |1|Foam sheet|0.6|0.6|0.10|0.036|2.232|2|-|4.464|-|85|379.44|
 |2|Nylon rod|-|-|-|-|0.801|1|-|0.801|-|148|11.85|
+|3|1 inch L clamp|-|-|-|-|0.015|3|-|0.045|-|153|6.885|
+|4|1/2 inch L clamp|-|-|-|-|0.008|18|-|0.144|-|153|22.032|
+|5|U clamp|-|-|-|-|0.004|2|-|0.008|-|153|1.224|
+|6||
